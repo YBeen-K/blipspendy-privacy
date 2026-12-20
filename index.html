@@ -1,0 +1,783 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>BlipSpendy 개인정보처리방침 · Privacy Policy</title>
+<meta name="description" content="BlipSpendy 개인정보처리방침 — 지출 기록·영수증 사진·음성·글자 인식은 모두 기기 안에서만 처리됩니다. / BlipSpendy Privacy Policy: everything stays on your device." />
+<meta name="robots" content="index, follow" />
+<meta name="theme-color" content="#F7F6F2" />
+<style>
+  :root{
+    --bg:#F7F6F2;
+    --bg-soft:#EFEDE7;
+    --card:#FFFFFF;
+    --ink:#2A2825;
+    --ink-soft:#5F6875;
+    --line:#E6E2D9;
+    --line-strong:#D6D0C4;
+    --accent:#4E6EF2;
+    --accent-deep:#2F4BC0;
+    --clay:#C25A36;
+    --radius:16px;
+  }
+  *{box-sizing:border-box;}
+  html{-webkit-text-size-adjust:100%;}
+  [hidden]{display:none !important;}
+  body{
+    margin:0;
+    background:
+      radial-gradient(1100px 500px at 12% -6%, #EDF0FA 0%, rgba(237,240,250,0) 60%),
+      radial-gradient(900px 480px at 92% 4%, #F5EFE7 0%, rgba(245,239,231,0) 62%),
+      var(--bg);
+    color:var(--ink);
+    font-family:-apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", "Noto Sans KR",
+      "Malgun Gothic", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    font-size:16.5px;
+    line-height:1.78;
+    letter-spacing:-0.005em;
+    word-break:keep-all;
+  }
+  .wrap{max-width:800px;margin:0 auto;padding:34px 20px 72px;}
+
+  /* ── header ── */
+  header.top{
+    display:flex;align-items:flex-start;justify-content:space-between;
+    gap:16px;flex-wrap:wrap;margin-bottom:26px;
+  }
+  .brand{display:flex;align-items:center;gap:11px;}
+  .mark{
+    width:40px;height:40px;border-radius:12px;flex:0 0 auto;
+    background:linear-gradient(150deg,#E7EDFE,#CDD9FB);
+    border:1px solid #B6C6F4;
+    color:var(--accent-deep);
+    display:flex;align-items:center;justify-content:center;
+    font-weight:700;font-size:16px;letter-spacing:-0.03em;
+  }
+  .brand-name{font-weight:700;font-size:17px;letter-spacing:-0.01em;line-height:1.25;}
+  .brand-sub{font-size:12.5px;color:var(--ink-soft);line-height:1.35;}
+
+  .lang{
+    display:inline-flex;background:var(--card);border:1px solid var(--line);
+    border-radius:999px;padding:4px;gap:2px;flex-wrap:wrap;
+  }
+  .lang button{
+    appearance:none;border:0;background:transparent;color:var(--ink-soft);
+    font:inherit;font-size:13.5px;font-weight:600;line-height:1;
+    padding:9px 14px;border-radius:999px;cursor:pointer;
+    transition:background .18s ease,color .18s ease;
+  }
+  .lang button:hover{color:var(--accent-deep);}
+  .lang button[aria-pressed="true"]{background:var(--accent);color:#fff;}
+  .lang button:focus-visible{outline:2px solid var(--accent-deep);outline-offset:2px;}
+
+  /* ── titles ── */
+  h1{
+    font-size:clamp(27px,6.4vw,36px);line-height:1.28;letter-spacing:-0.03em;
+    margin:0 0 10px;font-weight:700;
+  }
+  .meta{font-size:13.5px;color:var(--ink-soft);margin:0 0 26px;}
+  .meta span{white-space:nowrap;}
+  .meta .dot{opacity:.5;margin:0 7px;}
+
+  .lead{
+    font-size:17px;color:#3D3A35;margin:0 0 4px;
+  }
+  .lead strong{background:linear-gradient(transparent 62%, #DCE4FC 62%);font-weight:700;}
+
+  /* ── highlight cards ── */
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:24px 0 8px;}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:14px;
+    padding:15px 14px;
+  }
+  .card .ico{font-size:18px;line-height:1;display:block;margin-bottom:8px;}
+  .card b{display:block;font-size:14px;letter-spacing:-0.01em;margin-bottom:3px;}
+  .card span{display:block;font-size:12.5px;color:var(--ink-soft);line-height:1.5;}
+
+  /* ── sections ── */
+  section{padding-top:26px;}
+  h2{
+    font-size:17.5px;letter-spacing:-0.02em;margin:0 0 10px;line-height:1.45;
+    display:flex;gap:9px;align-items:baseline;font-weight:700;
+  }
+  h2 .num{
+    flex:0 0 auto;font-size:12.5px;font-weight:700;color:var(--accent-deep);
+    background:#E8EEFD;border:1px solid #D3DFFA;border-radius:7px;
+    padding:1px 7px;transform:translateY(-2px);
+  }
+  h3{font-size:15px;margin:16px 0 4px;letter-spacing:-0.01em;}
+  p{margin:0 0 11px;}
+  ul{margin:0 0 12px;padding-left:0;list-style:none;}
+  ul li{
+    position:relative;padding-left:16px;margin-bottom:7px;
+  }
+  ul li::before{
+    content:"";position:absolute;left:2px;top:.72em;
+    width:5px;height:5px;border-radius:50%;background:#B4C4F3;
+  }
+  a{color:var(--accent-deep);text-decoration:underline;text-decoration-color:#B4C4F3;text-underline-offset:3px;}
+  a:hover{color:var(--clay);text-decoration-color:#E6B8A5;}
+  a:focus-visible{outline:2px solid var(--accent-deep);outline-offset:2px;border-radius:3px;}
+
+  .note{
+    background:var(--bg-soft);border:1px solid var(--line-strong);border-left:3px solid var(--accent);
+    border-radius:10px;padding:13px 15px;font-size:14.5px;color:#46433D;margin:14px 0 16px;
+  }
+  .note b{color:var(--ink);}
+  code{
+    font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size:.88em;background:#EFECE4;border:1px solid #E1DBCE;
+    border-radius:5px;padding:1px 5px;word-break:break-all;
+  }
+  hr{border:0;border-top:1px solid var(--line);margin:30px 0 0;}
+
+  .contact{
+    background:var(--card);border:1px solid var(--line-strong);border-radius:var(--radius);
+    padding:18px 18px 16px;margin-top:12px;
+  }
+  .contact dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:6px 14px;font-size:15px;}
+  .contact dt{color:var(--ink-soft);font-size:13.5px;padding-top:2px;}
+  .contact dd{margin:0;}
+
+  footer{
+    margin-top:34px;padding-top:18px;border-top:1px solid var(--line);
+    font-size:12.5px;color:var(--ink-soft);display:flex;justify-content:space-between;
+    gap:10px;flex-wrap:wrap;
+  }
+
+  @media (max-width:620px){
+    body{font-size:16px;}
+    .wrap{padding:24px 17px 56px;}
+    .cards{grid-template-columns:1fr;gap:8px;}
+    .card{display:grid;grid-template-columns:auto 1fr;gap:2px 11px;padding:13px 14px;align-items:start;}
+    .card .ico{grid-row:1 / span 2;margin:2px 0 0;font-size:17px;}
+    .card b{margin-bottom:1px;}
+    .contact dl{grid-template-columns:1fr;gap:2px;}
+    .contact dt{margin-top:8px;}
+    header.top{gap:12px;}
+    .lang button{padding:8px 12px;font-size:13px;}
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#191A1E; --bg-soft:#23252B; --card:#202228; --ink:#ECEEF4; --ink-soft:#A9B0BC;
+      --line:#33363F; --line-strong:#434752; --accent:#7E97F7; --accent-deep:#B4C3FB; --clay:#E39A78;
+    }
+    body{
+      background:
+        radial-gradient(1000px 460px at 12% -6%, #23262D 0%, rgba(35,38,45,0) 60%),
+        radial-gradient(800px 420px at 92% 4%, #23242A 0%, rgba(35,36,42,0) 62%),
+        var(--bg);
+    }
+    .lead{color:#D8DBE2;}
+    .lead strong{background:linear-gradient(transparent 62%, #2B3550 62%);}
+    .note{color:#C6CAD2;}
+    h2 .num{background:#232B45;border-color:#33406A;}
+    .mark{background:linear-gradient(150deg,#262C40,#2D3550);border-color:#3A4566;}
+    code{background:#26282F;border-color:#383C47;}
+    ul li::before{background:#5F72B8;}
+    a{text-decoration-color:#5F72B8;}
+    a:hover{text-decoration-color:#8C5B45;}
+    .lang button[aria-pressed="true"]{color:#171A24;}
+  }
+  @media print{
+    body{background:#fff;color:#000;}
+    .lang{display:none;}
+    .wrap{max-width:none;padding:0;}
+    section{padding-top:18px;}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="top">
+    <div class="brand">
+      <div class="mark" aria-hidden="true">BS</div>
+      <div>
+        <div class="brand-name">BlipSpendy</div>
+        <div class="brand-sub" data-ko>개인정보처리방침</div>
+        <div class="brand-sub" data-en hidden>Privacy Policy</div>
+        <div class="brand-sub" data-de hidden>Datenschutzerklärung</div>
+        <div class="brand-sub" data-ja hidden>プライバシーポリシー</div>
+      </div>
+    </div>
+    <div class="lang" role="group" aria-label="Language / 언어">
+      <button type="button" data-set="ko" aria-pressed="true" lang="ko">한국어</button>
+      <button type="button" data-set="en" aria-pressed="false" lang="en">English</button>
+      <button type="button" data-set="de" aria-pressed="false" lang="de">Deutsch</button>
+      <button type="button" data-set="ja" aria-pressed="false" lang="ja">日本語</button>
+    </div>
+  </header>
+
+  <!-- ══════════════════ 한국어 ══════════════════ -->
+  <main id="page-ko" lang="ko">
+    <h1>개인정보처리방침</h1>
+    <p class="meta">
+      <span>시행일 2026년 12월 20일</span>
+      <span class="dot">·</span>
+      <span>최종 수정 2026년 12월 20일</span>
+    </p>
+
+    <p class="lead">
+      BlipSpendy(이하 “앱”)는 말 한마디, 사진 한 장으로 지출을 기록하는 가계부 앱입니다.
+      <strong>지출 내역, 장부, 영수증 사진, 음성 인식, 글자 인식(OCR), 백업 파일은 모두 사용자의 기기 안에서만 처리되고 저장되며, 개발자의 서버로 전송되거나 수집되지 않습니다.</strong>
+    </p>
+
+    <div class="cards">
+      <div class="card"><span class="ico" aria-hidden="true">🔒</span><b>기기 안에서만</b><span>기록·영수증·음성 모두 온디바이스</span></div>
+      <div class="card"><span class="ico" aria-hidden="true">👤</span><b>계정·서버 없음</b><span>회원가입 없이, 개발자 서버 없이</span></div>
+      <div class="card"><span class="ico" aria-hidden="true">📢</span><b>광고는 Google이</b><span>배너 광고만 AdMob 사용</span></div>
+    </div>
+
+    <section>
+      <h2><span class="num">1</span>앱이 처리하는 정보</h2>
+      <p>앱은 사용자가 직접 입력하거나 가져온 내용만 다룹니다.</p>
+      <ul>
+        <li>지출 내역(금액, 항목명·상호, 날짜와 시각, 결제수단, 대분류), 장부와 대표 통화, 장부 설정</li>
+        <li>영수증 사진과 그 사진에서 기기 안에서 읽어 낸 글자·금액(OCR)</li>
+        <li>마이크로 말한 음성에서 인식된 텍스트와, 그것으로부터 정리된 지출 기록</li>
+        <li>사용자가 직접 만든 백업 파일(.zip)과 내보내기 파일(CSV, Markdown, PDF, 영수증 사진 묶음)</li>
+        <li>앱 설정값(언어, 글자 크기 등)</li>
+      </ul>
+      <p>이 내용은 <b>모두 사용자의 기기 내부 저장 공간(앱 전용 영역)에만 저장</b>되며, 개발자는 열람할 수 없습니다.</p>
+      <div class="note">
+        <b>개발자가 수집하는 개인정보는 없습니다.</b> 앱은 이름, 이메일, 전화번호, 주소, 연락처, 위치, 결제 정보를 요청하지도 저장하지도 않으며, 앱 계정이나 개발자 서버가 존재하지 않습니다.
+      </div>
+    </section>
+
+    <section>
+      <h2><span class="num">2</span>기기 안에서 처리되는 방식</h2>
+      <ul>
+        <li><b>글자 인식(OCR)</b> — Google ML Kit의 온디바이스 인식 모델(한국어·라틴 문자, 일본어)이 기기 안에서 실행됩니다. 영수증 사진과 인식 결과는 외부로 전송되지 않습니다.</li>
+        <li><b>음성 지출 기록</b> — 말한 내용을 기기의 기본 음성 인식 서비스(Android SpeechRecognizer)로 글로 바꾸고, 금액·항목명·대분류 정리는 기기 안에서 처리합니다. 음성 인식 과정은 아래 4번 ‘제3자 서비스’를 참고해 주세요.</li>
+        <li><b>자동 분류·집계</b> — 입력 내용의 정리, 대분류·결제수단 학습, 통계 계산은 모두 기기 안에서 이루어집니다.</li>
+        <li><b>저장·보관</b> — 지출 데이터와 영수증 사진은 앱 전용 내부 저장 공간에 보관되어 다른 앱이 읽을 수 없습니다.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2><span class="num">3</span>기기 접근과 권한</h2>
+      <ul>
+        <li><b>카메라</b> — 영수증을 촬영할 때만 사용합니다. 기기의 기본 카메라 앱으로 찍은 사진 한 장을 앱 전용 임시 경로로 받아 기기 안에서 바로 글자 인식하며, 기본 갤러리에 따로 저장하지 않습니다.</li>
+        <li><b>마이크</b> — 음성으로 지출을 기록할 때만 사용합니다. 말한 내용은 글자로 바꾸는 목적에만 쓰입니다.</li>
+        <li><b>사진·미디어</b> — 영수증을 첨부할 때는 시스템 사진 선택기로 <b>사용자가 직접 고른 사진 한 장만</b> 열람하며, 갤러리 전체를 읽는 권한은 요청하지 않습니다. 영수증을 ‘앨범에 저장’할 때는 Android 10 이상에서 별도 권한 없이 <code>Pictures/BlipSpendy</code> 폴더에 저장하고, Android 9 이하에서만 저장 권한을 요청합니다.</li>
+        <li><b>인터넷·네트워크 상태</b> — 화면 하단의 배너 광고를 불러오는 데만 사용합니다. 지출 기록, 영수증 사진, 음성 내용을 전송하는 데 쓰지 않습니다.</li>
+      </ul>
+      <p>위 권한은 모두 앱의 기능을 수행하기 위한 목적으로만 사용되며, 광고나 다른 목적을 위해 사용자의 지출 기록·사진을 열람하지 않습니다.</p>
+    </section>
+
+    <section>
+      <h2><span class="num">4</span>제3자 서비스</h2>
+      <h3>Google AdMob (배너 광고)</h3>
+      <p>앱은 무료로 제공되며, 메인 화면 하단의 배너 광고를 위해 Google AdMob을 사용합니다. 이 과정에서 Google은 광고 제공과 측정을 위해 다음과 같은 정보를 자체 정책에 따라 처리할 수 있습니다.</p>
+      <ul>
+        <li>광고 ID(AD_ID), 기기 및 앱 정보(기기 종류, 운영체제, 앱 버전, 언어, 대략적인 지역 등)</li>
+        <li>광고 노출·클릭 등 광고 상호작용 정보</li>
+      </ul>
+      <p>개발자는 이 정보를 별도로 수집·저장하거나 광고주에게 제공하지 않습니다. 자세한 내용은 Google의 정책을 참고해 주세요.</p>
+      <ul>
+        <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google 개인정보처리방침</a></li>
+        <li><a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">Google 광고 정책 및 광고 기술</a></li>
+      </ul>
+      <p>광고 ID는 기기 설정에서 재설정하거나 맞춤 광고를 끌 수 있습니다. (Android: <b>설정 → Google → 광고</b>)</p>
+
+      <h3>기기의 기본 음성 인식 (Google 음성 인식 등)</h3>
+      <p>음성 지출 기록은 Android의 기본 음성 인식 서비스(SpeechRecognizer)를 사용합니다. 기기와 설정에 따라 말한 음성이 Google의 음성 인식 서비스로 전송되어 글자로 변환될 수 있으며, 이때의 음성 처리는 Google 개인정보처리방침을 따릅니다. 앱은 인식된 글자 결과만 전달받아 기기 안에 저장하며, 개발자는 음성이나 인식 결과를 따로 보관하지 않습니다.</p>
+
+      <h3>Google Play 결제 (인앱 구매)</h3>
+      <p>‘개발자 응원하기’(월간·연간·평생 응원 및 광고 제거) 구매와 구매 복원은 <b>Google Play 결제 시스템</b>을 통해 이루어집니다.</p>
+      <ul>
+        <li>카드 번호 등 결제 수단 정보는 Google이 처리하며, <b>개발자는 결제 정보를 수집하거나 보관하지 않습니다.</b></li>
+        <li>앱은 구매 여부(광고 제거 적용 상태)를 확인하기 위해 Google Play가 제공하는 구매 정보를 사용하고, 그 결과를 기기 안에만 저장합니다.</li>
+      </ul>
+      <p>결제 관련 개인정보 처리에 대해서는 <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google 개인정보처리방침</a>과 Google Play 서비스 약관이 적용됩니다.</p>
+    </section>
+
+    <section>
+      <h2><span class="num">5</span>아동의 개인정보</h2>
+      <p>앱은 만 14세 미만 아동(각 국가에서 정한 법정 연령 미만의 아동)의 개인정보를 의도적으로 수집하지 않습니다. 앱에는 계정과 개발자 서버가 없어 아동을 포함한 어떤 이용자의 개인정보도 개발자가 수집하지 않으며, 아동이 앱을 사용하더라도 개발자가 받는 정보는 없습니다.</p>
+    </section>
+
+    <section>
+      <h2><span class="num">6</span>보관 기간과 삭제</h2>
+      <ul>
+        <li>지출 기록, 장부, 영수증 사진, 설정은 사용자가 앱 안에서 삭제하거나 <b>앱을 삭제할 때 기기에서 함께 삭제</b>됩니다. 앱의 ‘설정 → 모든 데이터 삭제’로 한 번에 지울 수도 있습니다.</li>
+        <li>사용자가 직접 저장한 <b>백업 파일(.zip)</b>과 내보내기 파일(CSV, Markdown, PDF, 영수증 사진 묶음)은 사용자가 지정한 위치나 공유한 대상 앱에 남으므로, 필요 없으면 사용자가 직접 삭제합니다. ‘앨범에 저장’한 영수증 사진도 갤러리에 남아 있으니 직접 삭제해 주세요.</li>
+        <li>기기의 Android 자동 백업 기능이 켜져 있으면 앱 데이터가 사용자의 Google 계정 백업에 포함될 수 있습니다. 이는 기기의 백업 설정에 따릅니다.</li>
+        <li>개발자는 보관 중인 이용자 데이터가 없으므로 별도의 삭제 요청 절차가 필요하지 않습니다. 문의가 있으면 아래 연락처로 알려 주세요.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2><span class="num">7</span>안전성 확보</h2>
+      <p>앱은 지출 기록과 영수증 사진을 외부로 보내지 않고 기기 안에서만 처리하므로, 처리 과정에서 내용이 전송될 구간이 없습니다. 저장된 자료는 앱 전용 영역에 보관되어 다른 앱이 접근할 수 없습니다. 다만 기기 분실, 화면 잠금 미설정, 루팅 등 기기 자체의 위험은 이용자의 기기 관리에 따릅니다.</p>
+    </section>
+
+    <section>
+      <h2><span class="num">8</span>방침의 변경</h2>
+      <p>앱의 기능이나 사용하는 서비스가 바뀌면 이 방침을 갱신합니다. 변경된 방침은 이 페이지에 게시하고 시행일을 함께 표시하며, 이용자에게 중요한 변경은 앱 업데이트 안내나 이 페이지 상단을 통해 알립니다.</p>
+    </section>
+
+    <section>
+      <h2><span class="num">9</span>문의</h2>
+      <p>개인정보 처리에 대해 궁금한 점이나 요청이 있으면 아래로 연락해 주세요.</p>
+      <div class="contact">
+        <dl>
+          <dt>개발자</dt>
+          <dd>YBeen Studio (개인 개발자)</dd>
+          <dt>앱</dt>
+          <dd>BlipSpendy (Android)</dd>
+          <dt>문의</dt>
+          <dd><a href="mailto:bibaran8967@gmail.com">bibaran8967@gmail.com</a> ·
+              <a href="https://github.com/YBeen-K/blipspendy-privacy/issues" target="_blank" rel="noopener noreferrer">문의 남기기 (GitHub Issues)</a></dd>
+        </dl>
+      </div>
+    </section>
+
+    <footer>
+      <span>© 2026 YBeen Studio · BlipSpendy</span>
+      <span>시행일 2026년 12월 20일</span>
+    </footer>
+  </main>
+
+  <!-- ══════════════════ English ══════════════════ -->
+  <main id="page-en" lang="en" hidden>
+    <h1>Privacy Policy</h1>
+    <p class="meta">
+      <span>Effective 20 December 2026</span>
+      <span class="dot">·</span>
+      <span>Last updated 20 December 2026</span>
+    </p>
+
+    <p class="lead">
+      BlipSpendy (“the app”) is a spending tracker that records expenses with a quick word or a photo.
+      <strong>Your expense records, ledgers, receipt photos, speech recognition, text recognition (OCR) and backup files are processed and stored only on your own device — never sent to or collected by the developer’s server.</strong>
+    </p>
+
+    <div class="cards">
+      <div class="card"><span class="ico" aria-hidden="true">🔒</span><b>On-device only</b><span>Records, receipts and speech stay local</span></div>
+      <div class="card"><span class="ico" aria-hidden="true">👤</span><b>No account, no server</b><span>No sign-up, no developer server</span></div>
+      <div class="card"><span class="ico" aria-hidden="true">📢</span><b>Ads by Google</b><span>Only a banner through AdMob</span></div>
+    </div>
+
+    <section>
+      <h2><span class="num">1</span>What the app handles</h2>
+      <p>The app only deals with what you enter or bring into it.</p>
+      <ul>
+        <li>Expense records (amount, item or merchant name, date and time, payment method, category), ledgers with their main currency, and ledger settings</li>
+        <li>Receipt photos and the text and amounts read from them on the device (OCR)</li>
+        <li>Text recognized from what you say into the microphone and the expense record built from it</li>
+        <li>Backup files (.zip) and exported files you create (CSV, Markdown, PDF, or a bundle of receipt photos)</li>
+        <li>App settings (language, text size, and the like)</li>
+      </ul>
+      <p>All of this is <b>stored only in the app’s private storage on your device</b>, and the developer cannot read it.</p>
+      <div class="note">
+        <b>The developer collects no personal data.</b> The app does not ask for or store your name, email, phone number, address, contacts, location or payment details, and there is no app account and no developer server.
+      </div>
+    </section>
+
+    <section>
+      <h2><span class="num">2</span>How processing works on the device</h2>
+      <ul>
+        <li><b>Text recognition (OCR)</b> — Google ML Kit’s on-device recognizer (Korean/Latin script and Japanese) runs on the device. Receipt photos and recognition results are not sent anywhere.</li>
+        <li><b>Voice expense entry</b> — what you say is turned into text by your device’s built-in speech recognition service (Android SpeechRecognizer), and the amount, item and category are parsed on the device. See “Third-party services” in section 4 for how speech recognition works.</li>
+        <li><b>Automatic sorting and totals</b> — tidying up entries, learning categories and payment methods, and calculating statistics all happen on the device.</li>
+        <li><b>Storage</b> — expense data and receipt photos are kept in the app’s private storage, which other apps cannot read.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2><span class="num">3</span>Device access and permissions</h2>
+      <ul>
+        <li><b>Camera</b> — used only to photograph a receipt. A single photo taken with your device’s default camera app goes to the app’s private temporary path and is read on the device right away; it is not saved separately to your default gallery.</li>
+        <li><b>Microphone</b> — used only to record an expense by voice. What you say is used only to turn it into text.</li>
+        <li><b>Photos and media</b> — when you attach a receipt, the system photo picker lets the app open <b>only the single photo you choose</b>; it does not request permission to read your whole gallery. When you “Save to album”, on Android 10 and later the receipt is saved to <code>Pictures/BlipSpendy</code> without any extra permission, and only on Android 9 and earlier does the app request storage write permission.</li>
+        <li><b>Internet and network state</b> — used only to load the banner ad at the bottom of the screen. Never used to send your expense records, receipt photos or speech.</li>
+      </ul>
+      <p>Every permission is used solely to perform the app’s features. Your expense records and photos are never opened for advertising or any other purpose.</p>
+    </section>
+
+    <section>
+      <h2><span class="num">4</span>Third-party services</h2>
+      <h3>Google AdMob (banner advertising)</h3>
+      <p>The app is free and shows a banner ad at the bottom of the main screen through Google AdMob. To serve and measure ads, Google may process the following under its own policies:</p>
+      <ul>
+        <li>Advertising ID (AD_ID), device and app information (device type, operating system, app version, language, approximate region)</li>
+        <li>Ad interaction information such as impressions and clicks</li>
+      </ul>
+      <p>The developer does not separately collect, store or share this information with advertisers. See Google’s policies for details.</p>
+      <ul>
+        <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a></li>
+        <li><a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">How Google uses advertising</a></li>
+      </ul>
+      <p>You can reset your advertising ID or turn off personalized ads in your device settings. (Android: <b>Settings → Google → Ads</b>)</p>
+
+      <h3>Your device’s built-in speech recognition (e.g. Google Speech Recognition)</h3>
+      <p>Voice expense entry uses Android’s built-in speech recognition service (SpeechRecognizer). Depending on the device and its settings, your spoken audio may be sent to Google’s speech recognition service and converted to text, and that processing is governed by the Google Privacy Policy. The app receives only the recognized text and stores it on the device; the developer keeps neither your audio nor the recognition results.</p>
+
+      <h3>Google Play Billing (in-app purchases)</h3>
+      <p>Buying and restoring “Support the developer” (monthly, yearly or lifetime support with ad removal) is handled by <b>Google Play’s billing system</b>.</p>
+      <ul>
+        <li>Payment details such as card numbers are processed by Google; <b>the developer does not collect or keep any payment information.</b></li>
+        <li>To check whether ad removal is active, the app uses purchase information provided by Google Play and keeps the result only on your device.</li>
+      </ul>
+      <p>Payment-related personal data is governed by the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a> and the Google Play Terms of Service.</p>
+    </section>
+
+    <section>
+      <h2><span class="num">5</span>Children’s privacy</h2>
+      <p>The app does not knowingly collect personal information from children under 14 (or under the minimum legal age in your country). Because there is no account and no developer server, the developer collects no personal data from any user, children included, and receives nothing when a child uses the app.</p>
+    </section>
+
+    <section>
+      <h2><span class="num">6</span>Retention and deletion</h2>
+      <ul>
+        <li>Expense records, ledgers, receipt photos and settings are deleted from the device when you delete them in the app or <b>uninstall the app</b>. You can also erase everything at once with Settings → Clear all data.</li>
+        <li>Backup files (.zip) and exported files (CSV, Markdown, PDF, bundles of receipt photos) you save stay wherever you saved or shared them, so delete them yourself if you no longer need them. Receipt photos you “Save to album” also remain in your gallery — delete them yourself if needed.</li>
+        <li>If your device’s Android auto-backup is on, app data may be included in your Google account backup. That depends on your device’s backup settings.</li>
+        <li>The developer holds no user data, so no separate deletion request is needed. If you have any question, use the contact below.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2><span class="num">7</span>Security</h2>
+      <p>Because expense records and receipt photos are processed only on the device and never sent out, there is no transmission path for them. Stored material sits in the app’s private storage, out of reach of other apps. Risks inherent to the device itself — loss, a disabled screen lock, rooting — remain a matter of how you manage your device.</p>
+    </section>
+
+    <section>
+      <h2><span class="num">8</span>Changes to this policy</h2>
+      <p>This policy is updated whenever the app’s features or the services it uses change. The revised policy is posted on this page with its effective date, and significant changes are announced through app update notes or at the top of this page.</p>
+    </section>
+
+    <section>
+      <h2><span class="num">9</span>Contact</h2>
+      <p>For any question or request about how your information is handled, please reach out.</p>
+      <div class="contact">
+        <dl>
+          <dt>Developer</dt>
+          <dd>YBeen Studio (individual developer)</dd>
+          <dt>App</dt>
+          <dd>BlipSpendy (Android)</dd>
+          <dt>Contact</dt>
+          <dd><a href="mailto:bibaran8967@gmail.com">bibaran8967@gmail.com</a> ·
+              <a href="https://github.com/YBeen-K/blipspendy-privacy/issues" target="_blank" rel="noopener noreferrer">Leave a message (GitHub Issues)</a></dd>
+        </dl>
+      </div>
+    </section>
+
+    <footer>
+      <span>© 2026 YBeen Studio · BlipSpendy</span>
+      <span>Effective 20 December 2026</span>
+    </footer>
+  </main>
+
+  <!-- ══════════════════ Deutsch ══════════════════ -->
+  <main id="page-de" lang="de" hidden>
+    <h1>Datenschutzerklärung</h1>
+    <p class="meta">
+      <span>Gültig ab 20. Dezember 2026</span>
+      <span class="dot">·</span>
+      <span>Zuletzt aktualisiert am 20. Dezember 2026</span>
+    </p>
+
+    <p class="lead">
+      BlipSpendy („die App“) ist ein Haushaltsbuch, das Ausgaben mit einem Satz oder einem Foto festhält.
+      <strong>Ausgaben, Haushaltsbücher, Belegfotos, Spracherkennung, Texterkennung (OCR) und Sicherungsdateien werden ausschließlich auf deinem Gerät verarbeitet und gespeichert – sie werden niemals an einen Server des Entwicklers gesendet oder von ihm erfasst.</strong>
+    </p>
+
+    <div class="cards">
+      <div class="card"><span class="ico" aria-hidden="true">🔒</span><b>Nur auf dem Gerät</b><span>Ausgaben, Belege und Sprache bleiben lokal</span></div>
+      <div class="card"><span class="ico" aria-hidden="true">👤</span><b>Kein Konto, kein Server</b><span>Ohne Registrierung, ohne Entwicklerserver</span></div>
+      <div class="card"><span class="ico" aria-hidden="true">📢</span><b>Werbung von Google</b><span>Nur ein Banner über AdMob</span></div>
+    </div>
+
+    <section>
+      <h2><span class="num">1</span>Welche Daten die App verarbeitet</h2>
+      <p>Die App verarbeitet nur, was du selbst eingibst oder hinzufügst.</p>
+      <ul>
+        <li>Ausgaben (Betrag, Artikel- oder Händlername, Datum und Uhrzeit, Zahlungsart, Kategorie), Haushaltsbücher mit ihrer Hauptwährung und Bucheinstellungen</li>
+        <li>Belegfotos und die daraus auf dem Gerät gelesenen Texte und Beträge (OCR)</li>
+        <li>Text, der aus deiner Spracheingabe erkannt wird, und die daraus erstellte Ausgabe</li>
+        <li>Von dir erstellte Sicherungsdateien (.zip) und Exportdateien (CSV, Markdown, PDF, Sammlung von Belegfotos)</li>
+        <li>App-Einstellungen (Sprache, Textgröße usw.)</li>
+      </ul>
+      <p>All das wird <b>nur im app-eigenen Speicher auf deinem Gerät gespeichert</b>; der Entwickler kann es nicht lesen.</p>
+      <div class="note">
+        <b>Der Entwickler erhebt keine personenbezogenen Daten.</b> Die App fragt weder nach Name, E-Mail-Adresse, Telefonnummer, Anschrift, Kontakten, Standort noch Zahlungsdaten und speichert sie nicht; es gibt kein Benutzerkonto und keinen Entwicklerserver.
+      </div>
+    </section>
+
+    <section>
+      <h2><span class="num">2</span>Verarbeitung auf dem Gerät</h2>
+      <ul>
+        <li><b>Texterkennung (OCR)</b> — Googles ML-Kit-Modell zur Texterkennung (Koreanisch/Lateinisch und Japanisch) arbeitet direkt auf dem Gerät. Belegfotos und Erkennungsergebnisse werden nicht nach außen übertragen.</li>
+        <li><b>Spracheingabe</b> — Gesprochenes wird über den eingebauten Spracherkennungsdienst des Geräts (Android SpeechRecognizer) in Text umgewandelt; Betrag, Bezeichnung und Kategorie werden auf dem Gerät ausgewertet. Wie die Spracherkennung funktioniert, steht in Abschnitt 4 „Dienste von Drittanbietern“.</li>
+        <li><b>Automatische Zuordnung und Auswertung</b> — Aufräumen der Eingaben, Lernen von Kategorien und Zahlungsarten sowie Statistiken laufen vollständig auf dem Gerät.</li>
+        <li><b>Speicherung</b> — Ausgabendaten und Belegfotos liegen im app-eigenen internen Speicher, auf den andere Apps nicht zugreifen können.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2><span class="num">3</span>Gerätezugriff und Berechtigungen</h2>
+      <ul>
+        <li><b>Kamera</b> — wird nur beim Fotografieren eines Belegs verwendet. Ein einzelnes Foto aus der Standard-Kamera-App des Geräts wird in einen app-eigenen temporären Ordner übernommen, sofort auf dem Gerät erkannt und nicht zusätzlich in der Standardgalerie gespeichert.</li>
+        <li><b>Mikrofon</b> — wird nur für die Spracheingabe von Ausgaben verwendet. Das Gesagte dient ausschließlich dazu, es in Text umzuwandeln.</li>
+        <li><b>Fotos und Medien</b> — Beim Anhängen eines Belegs öffnet die System-Fotoauswahl <b>nur das eine von dir gewählte Foto</b>; eine Berechtigung zum Lesen der gesamten Galerie wird nicht angefordert. Bei „In Galerie speichern“ wird der Beleg ab Android 10 ohne zusätzliche Berechtigung in <code>Pictures/BlipSpendy</code> gespeichert; nur unter Android 9 und älter fragt die App nach der Schreibberechtigung für den Speicher.</li>
+        <li><b>Internet und Netzwerkstatus</b> — wird nur zum Laden des Bannerads unten auf dem Bildschirm verwendet. Ausgaben, Belegfotos oder Spracheingaben werden damit nicht übertragen.</li>
+      </ul>
+      <p>Alle Berechtigungen dienen ausschließlich den Funktionen der App. Deine Ausgaben und Fotos werden nie für Werbung oder andere Zwecke eingesehen.</p>
+    </section>
+
+    <section>
+      <h2><span class="num">4</span>Dienste von Drittanbietern</h2>
+      <h3>Google AdMob (Bannerwerbung)</h3>
+      <p>Die App ist kostenlos und zeigt unten auf dem Hauptbildschirm ein Bannerad über Google AdMob an. Um Werbung auszuliefern und zu messen, kann Google nach seinen eigenen Richtlinien folgende Daten verarbeiten:</p>
+      <ul>
+        <li>Werbe-ID (AD_ID), Geräte- und App-Informationen (Gerätetyp, Betriebssystem, App-Version, Sprache, ungefähre Region)</li>
+        <li>Informationen zu Werbeinteraktionen wie Einblendungen und Klicks</li>
+      </ul>
+      <p>Der Entwickler erhebt oder speichert diese Daten nicht gesondert und gibt sie nicht an Werbetreibende weiter. Einzelheiten findest du in Googles Richtlinien.</p>
+      <ul>
+        <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google-Datenschutzerklärung</a></li>
+        <li><a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">Wie Google Werbung nutzt</a></li>
+      </ul>
+      <p>Du kannst deine Werbe-ID in den Geräteeinstellungen zurücksetzen oder personalisierte Werbung deaktivieren. (Android: <b>Einstellungen → Google → Werbung</b>)</p>
+
+      <h3>Spracherkennung des Geräts (z. B. Google-Spracherkennung)</h3>
+      <p>Die Spracheingabe nutzt den Spracherkennungsdienst von Android (SpeechRecognizer). Je nach Gerät und Einstellungen kann deine Sprache an den Spracherkennungsdienst von Google übermittelt und dort in Text umgewandelt werden; dafür gilt die Google-Datenschutzerklärung. Die App erhält nur das erkannte Textergebnis und speichert es auf dem Gerät; der Entwickler bewahrt weder die Sprachaufnahme noch die Erkennungsergebnisse auf.</p>
+
+      <h3>Google Play Billing (In-App-Käufe)</h3>
+      <p>Kauf und Wiederherstellung von „Entwickler unterstützen“ (monatliche, jährliche oder lebenslange Unterstützung mit Werbeentfernung) laufen über das <b>Google-Play-Abrechnungssystem</b>.</p>
+      <ul>
+        <li>Zahlungsdaten wie Kartennummern verarbeitet Google; <b>der Entwickler erhebt und speichert keine Zahlungsinformationen.</b></li>
+        <li>Um den Status der Werbeentfernung zu prüfen, verwendet die App die von Google Play bereitgestellten Kaufinformationen und speichert das Ergebnis nur auf dem Gerät.</li>
+      </ul>
+      <p>Für personenbezogene Daten rund um Zahlungen gelten die <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google-Datenschutzerklärung</a> und die Google-Play-Nutzungsbedingungen.</p>
+    </section>
+
+    <section>
+      <h2><span class="num">5</span>Datenschutz für Kinder</h2>
+      <p>Die App erhebt wissentlich keine personenbezogenen Daten von Kindern unter 14 Jahren (oder unter dem gesetzlichen Mindestalter deines Landes). Da es weder ein Konto noch einen Entwicklerserver gibt, erhebt der Entwickler von keinem Nutzer personenbezogene Daten, auch nicht von Kindern, und erhält nichts, wenn ein Kind die App nutzt.</p>
+    </section>
+
+    <section>
+      <h2><span class="num">6</span>Aufbewahrung und Löschung</h2>
+      <ul>
+        <li>Ausgaben, Haushaltsbücher, Belegfotos und Einstellungen werden vom Gerät gelöscht, wenn du sie in der App löschst oder <b>die App deinstallierst</b>. Unter „Einstellungen → Alle Daten löschen“ kannst du auch alles auf einmal entfernen.</li>
+        <li>Von dir gespeicherte Sicherungsdateien (.zip) und Exportdateien (CSV, Markdown, PDF, Sammlungen von Belegfotos) bleiben am gewählten Ort bzw. in der gewählten App; lösche sie selbst, wenn du sie nicht mehr brauchst. Auch Belegfotos, die du mit „In Galerie speichern“ gespeichert hast, bleiben in der Galerie und müssen von dir gelöscht werden.</li>
+        <li>Ist die automatische Android-Sicherung deines Geräts aktiv, können App-Daten in der Sicherung deines Google-Kontos enthalten sein. Das hängt von deinen Geräte-Sicherungseinstellungen ab.</li>
+        <li>Der Entwickler hat keine Nutzerdaten gespeichert, daher ist kein gesondertes Löschverfahren nötig. Bei Fragen nutze bitte den Kontakt unten.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2><span class="num">7</span>Sicherheit</h2>
+      <p>Da Ausgaben und Belegfotos nur auf dem Gerät verarbeitet und nie nach außen gesendet werden, gibt es keinen Übertragungsweg für sie. Gespeicherte Daten liegen im app-eigenen Speicher und sind für andere Apps nicht zugänglich. Risiken des Geräts selbst – Verlust, keine Bildschirmsperre, Rooting – bleiben eine Frage der Geräteverwaltung durch dich.</p>
+    </section>
+
+    <section>
+      <h2><span class="num">8</span>Änderungen dieser Erklärung</h2>
+      <p>Diese Erklärung wird aktualisiert, wenn sich Funktionen der App oder genutzte Dienste ändern. Die geänderte Fassung wird auf dieser Seite mit Gültigkeitsdatum veröffentlicht; über wichtige Änderungen informieren wir über Update-Hinweise in der App oder oben auf dieser Seite.</p>
+    </section>
+
+    <section>
+      <h2><span class="num">9</span>Kontakt</h2>
+      <p>Bei Fragen oder Anliegen zur Datenverarbeitung melde dich bitte unten.</p>
+      <div class="contact">
+        <dl>
+          <dt>Entwickler</dt>
+          <dd>YBeen Studio (Einzelentwickler)</dd>
+          <dt>App</dt>
+          <dd>BlipSpendy (Android)</dd>
+          <dt>Kontakt</dt>
+          <dd><a href="mailto:bibaran8967@gmail.com">bibaran8967@gmail.com</a> ·
+              <a href="https://github.com/YBeen-K/blipspendy-privacy/issues" target="_blank" rel="noopener noreferrer">Nachricht hinterlassen (GitHub Issues)</a></dd>
+        </dl>
+      </div>
+    </section>
+
+    <footer>
+      <span>© 2026 YBeen Studio · BlipSpendy</span>
+      <span>Gültig ab 20. Dezember 2026</span>
+    </footer>
+  </main>
+
+  <!-- ══════════════════ 日本語 ══════════════════ -->
+  <main id="page-ja" lang="ja" hidden>
+    <h1>プライバシーポリシー</h1>
+    <p class="meta">
+      <span>施行日 2026年12月20日</span>
+      <span class="dot">·</span>
+      <span>最終更新 2026年12月20日</span>
+    </p>
+
+    <p class="lead">
+      BlipSpendy（以下「本アプリ」）は、ひとことや写真1枚で支出を記録する家計簿アプリです。
+      <strong>支出の記録、帳簿、レシート写真、音声認識、文字認識（OCR）、バックアップファイルは、すべてお使いの端末内だけで処理・保存され、開発者のサーバーに送信・収集されることはありません。</strong>
+    </p>
+
+    <div class="cards">
+      <div class="card"><span class="ico" aria-hidden="true">🔒</span><b>端末の中だけ</b><span>記録・レシート・音声すべてオンデバイス</span></div>
+      <div class="card"><span class="ico" aria-hidden="true">👤</span><b>アカウント・サーバーなし</b><span>登録不要、開発者サーバーなし</span></div>
+      <div class="card"><span class="ico" aria-hidden="true">📢</span><b>広告は Google が</b><span>バナー広告のみ AdMob を使用</span></div>
+    </div>
+
+    <section>
+      <h2><span class="num">1</span>本アプリが扱う情報</h2>
+      <p>本アプリは、利用者がご自身で入力・取り込んだ内容だけを扱います。</p>
+      <ul>
+        <li>支出の記録（金額、品目・店名、日付と時刻、支払方法、大分類）、帳簿とその基本通貨、帳簿の設定</li>
+        <li>レシート写真と、そこから端末内で読み取った文字・金額（OCR）</li>
+        <li>マイクに向かって話した音声から認識したテキストと、それをもとに作られた支出の記録</li>
+        <li>利用者が作成したバックアップファイル（.zip）とエクスポートファイル（CSV、Markdown、PDF、レシート写真のまとめ）</li>
+        <li>アプリの設定値（言語、文字サイズなど）</li>
+      </ul>
+      <p>これらは<b>すべてお使いの端末内の保存領域（アプリ専用の領域）にのみ保存</b>され、開発者は閲覧できません。</p>
+      <div class="note">
+        <b>開発者が収集する個人情報はありません。</b> 本アプリは、氏名、メールアドレス、電話番号、住所、連絡先、位置情報、決済情報を求めず、保存もしません。アプリのアカウントや開発者のサーバーも存在しません。
+      </div>
+    </section>
+
+    <section>
+      <h2><span class="num">2</span>端末内での処理</h2>
+      <ul>
+        <li><b>文字認識（OCR）</b> — Google ML Kit のオンデバイス認識モデル（韓国語・ラテン文字、日本語）が端末内で動作します。レシート写真や認識結果が外部に送信されることはありません。</li>
+        <li><b>音声での支出記録</b> — 話した内容を端末の基本音声認識サービス（Android SpeechRecognizer）で文字にし、金額・品目・大分類の整理は端末内で行います。音声認識の流れは下の「4. 第三者サービス」をご覧ください。</li>
+        <li><b>自動分類・集計</b> — 入力内容の整理、大分類・支払方法の学習、統計の計算は、すべて端末内で行われます。</li>
+        <li><b>保存・保管</b> — 支出データとレシート写真はアプリ専用の内部保存領域に保管され、他のアプリからは読み取れません。</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2><span class="num">3</span>端末へのアクセスと権限</h2>
+      <ul>
+        <li><b>カメラ</b> — レシートを撮影するときだけ使用します。端末の標準カメラアプリで撮った写真1枚をアプリ専用の一時保存先に受け取り、端末内ですぐに文字認識します。標準のギャラリーには別途保存しません。</li>
+        <li><b>マイク</b> — 音声で支出を記録するときだけ使用します。話した内容は文字にする目的にのみ使います。</li>
+        <li><b>写真・メディア</b> — レシートを添付するときは、システムの写真選択ツールで<b>利用者が選んだ写真1枚だけ</b>を読み取ります。ギャラリー全体を読み取る権限は要求しません。「アルバムに保存」するときは、Android 10 以降は追加の権限なしで <code>Pictures/BlipSpendy</code> フォルダに保存し、Android 9 以下でのみ保存する権限を求めます。</li>
+        <li><b>インターネット・ネットワーク状態</b> — 画面下部のバナー広告を読み込むときだけ使用します。支出の記録、レシート写真、音声の内容を送信するためには使いません。</li>
+      </ul>
+      <p>上記の権限はすべて本アプリの機能のためにのみ使用し、広告やその他の目的で利用者の支出記録や写真を閲覧することはありません。</p>
+    </section>
+
+    <section>
+      <h2><span class="num">4</span>第三者サービス</h2>
+      <h3>Google AdMob（バナー広告）</h3>
+      <p>本アプリは無料で提供され、メイン画面下部のバナー広告のために Google AdMob を使用します。その際、Google は広告の配信と計測のために、以下の情報を自社のポリシーに従って処理することがあります。</p>
+      <ul>
+        <li>広告 ID（AD_ID）、端末・アプリの情報（端末の種類、OS、アプリのバージョン、言語、おおよその地域など）</li>
+        <li>広告の表示・クリックなどの操作情報</li>
+      </ul>
+      <p>開発者がこれらの情報を別途収集・保存したり、広告主に提供したりすることはありません。詳しくは Google のポリシーをご覧ください。</p>
+      <ul>
+        <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google プライバシーポリシー</a></li>
+        <li><a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">Google の広告に関するポリシーと技術</a></li>
+      </ul>
+      <p>広告 ID は端末の設定でリセットしたり、パーソナライズ広告をオフにしたりできます。（Android：<b>設定 → Google → 広告</b>）</p>
+
+      <h3>端末の基本音声認識（Google 音声認識など）</h3>
+      <p>音声での支出記録には Android の基本音声認識サービス（SpeechRecognizer）を使用します。端末や設定によっては、話した音声が Google の音声認識サービスに送信されて文字に変換される場合があり、その処理は Google プライバシーポリシーに従います。本アプリは認識されたテキストの結果だけを受け取って端末内に保存し、開発者が音声や認識結果を別途保管することはありません。</p>
+
+      <h3>Google Play 決済（アプリ内購入）</h3>
+      <p>「開発者を応援する」（月額・年額・買い切りの応援、および広告の非表示）の購入と復元は、<b>Google Play の決済システム</b>を通じて行われます。</p>
+      <ul>
+        <li>カード番号などの支払情報は Google が処理し、<b>開発者は決済情報を収集・保管しません。</b></li>
+        <li>本アプリは、購入の有無（広告非表示の適用状態）を確認するために Google Play が提供する購入情報を使用し、その結果を端末内にのみ保存します。</li>
+      </ul>
+      <p>決済に関する個人情報の取り扱いには、<a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google プライバシーポリシー</a>および Google Play の利用規約が適用されます。</p>
+    </section>
+
+    <section>
+      <h2><span class="num">5</span>子どものプライバシー</h2>
+      <p>本アプリは、14歳未満（または各国が定める法定年齢未満）の子どもの個人情報を故意に収集しません。アカウントも開発者サーバーもないため、子どもを含め、どの利用者の個人情報も開発者は収集せず、子どもが本アプリを使っても開発者が受け取る情報はありません。</p>
+    </section>
+
+    <section>
+      <h2><span class="num">6</span>保存期間と削除</h2>
+      <ul>
+        <li>支出の記録、帳簿、レシート写真、設定は、アプリ内で削除するか、<b>アプリを削除すると端末からも一緒に削除</b>されます。アプリの「設定 → すべてのデータを削除」でまとめて消すこともできます。</li>
+        <li>利用者が保存した<b>バックアップファイル（.zip）</b>やエクスポートファイル（CSV、Markdown、PDF、レシート写真のまとめ）は、保存先や共有先のアプリに残るため、必要なくなったら利用者がご自身で削除してください。「アルバムに保存」したレシート写真もギャラリーに残るので、ご自身で削除してください。</li>
+        <li>端末の Android 自動バックアップが有効な場合、アプリのデータが利用者の Google アカウントのバックアップに含まれることがあります。これは端末のバックアップ設定によります。</li>
+        <li>開発者は保管している利用者データがないため、別途の削除依頼の手続きは必要ありません。ご不明な点があれば、下の連絡先までお知らせください。</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2><span class="num">7</span>安全性の確保</h2>
+      <p>本アプリは支出の記録やレシート写真を外部に送信せず端末内だけで処理するため、処理の過程で内容が送信される経路はありません。保存されたデータはアプリ専用の領域に保管され、他のアプリからはアクセスできません。ただし、端末の紛失、画面ロックの未設定、root 化など端末自体のリスクは、利用者の端末管理によります。</p>
+    </section>
+
+    <section>
+      <h2><span class="num">8</span>ポリシーの変更</h2>
+      <p>アプリの機能や利用するサービスが変わった場合は、このポリシーを更新します。変更後のポリシーはこのページに掲載し、施行日を併記します。利用者にとって重要な変更は、アプリのアップデート案内またはこのページ上部でお知らせします。</p>
+    </section>
+
+    <section>
+      <h2><span class="num">9</span>お問い合わせ</h2>
+      <p>個人情報の取り扱いについてご質問やご要望がある場合は、下記までご連絡ください。</p>
+      <div class="contact">
+        <dl>
+          <dt>開発者</dt>
+          <dd>YBeen Studio（個人開発者）</dd>
+          <dt>アプリ</dt>
+          <dd>BlipSpendy（Android）</dd>
+          <dt>お問い合わせ</dt>
+          <dd><a href="mailto:bibaran8967@gmail.com">bibaran8967@gmail.com</a> ·
+              <a href="https://github.com/YBeen-K/blipspendy-privacy/issues" target="_blank" rel="noopener noreferrer">メッセージを送る（GitHub Issues）</a></dd>
+        </dl>
+      </div>
+    </section>
+
+    <footer>
+      <span>© 2026 YBeen Studio · BlipSpendy</span>
+      <span>施行日 2026年12月20日</span>
+    </footer>
+  </main>
+
+</div>
+
+<script>
+(function () {
+  var langs = ['ko', 'en', 'de', 'ja'];
+  var pages = {};
+  langs.forEach(function (l) { pages[l] = document.getElementById('page-' + l); });
+  var buttons = Array.prototype.slice.call(document.querySelectorAll('.lang button'));
+  var subtitles = Array.prototype.slice.call(document.querySelectorAll('.brand-sub'));
+  var titles = {
+    ko: 'BlipSpendy 개인정보처리방침 · Privacy Policy',
+    en: 'BlipSpendy Privacy Policy · 개인정보처리방침',
+    de: 'BlipSpendy Datenschutzerklärung · Privacy Policy',
+    ja: 'BlipSpendy プライバシーポリシー · Privacy Policy'
+  };
+
+  function apply(lang) {
+    if (langs.indexOf(lang) < 0) lang = 'ko';
+    langs.forEach(function (l) { pages[l].hidden = l !== lang; });
+    document.documentElement.lang = lang;
+    document.title = titles[lang];
+    buttons.forEach(function (b) {
+      b.setAttribute('aria-pressed', String(b.getAttribute('data-set') === lang));
+    });
+    subtitles.forEach(function (s) {
+      s.hidden = !s.hasAttribute('data-' + lang);
+    });
+    try { localStorage.setItem('blipspendy-privacy-lang', lang); } catch (e) {}
+  }
+
+  buttons.forEach(function (b) {
+    b.addEventListener('click', function () { apply(b.getAttribute('data-set')); });
+  });
+
+  var initial = '';
+  try { initial = localStorage.getItem('blipspendy-privacy-lang') || ''; } catch (e) {}
+  var m = /[?&#]lang=(ko|en|de|ja)\b/.exec(location.href);
+  if (m) initial = m[1];
+  if (langs.indexOf(initial) < 0) {
+    var nav = (navigator.language || 'ko').slice(0, 2).toLowerCase();
+    initial = langs.indexOf(nav) >= 0 ? nav : 'ko';
+  }
+  apply(initial);
+})();
+</script>
+</body>
+</html>
